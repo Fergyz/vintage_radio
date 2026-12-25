@@ -15,7 +15,7 @@ Steps 1, 2 and the printing need no circuit board, so they can be done in any or
 | 8. Bench test | Steps 1, 2 and 7, speakers, SD card | 1, 2, 7 |
 | 9. Final assembly | Printed parts, hardware | 8 |
 
-If one small part is missing in steps 4 to 7, leave its position empty and carry on. The order runs from shortest to tallest only to make soldering easier. **Do not power the board with a part missing.**
+If one small part is missing in steps 4 to 7, leave its position empty and carry on. The order runs from shortest to tallest only to make soldering easier. **Do not power the board with a part missing from it.** The LED cable is the exception: it can be plugged in later.
 
 ## 1. Load the firmware
 
@@ -32,7 +32,7 @@ Follow `docs/Wiring Harness Assembly Guide.pdf`. Cut the four 12in leads in half
 
 **Button** (2-pin): either wire in either position.
 
-**LED** (3-pin at the board, 2-pin at the LED):
+**LED** (3-pin at the board, 2-pin at the LED). Waiting for the XHP-3 housing. The light is only an indicator, so nothing else waits for it.
 
 | Board plug | LED plug | LED leg |
 |---|---|---|
@@ -105,7 +105,7 @@ Plug each module into its headers to hold them straight, solder one or two pins 
 
 - [ ] M1, RP2040-Zero: two 9-pin, one 5-pin
 - [ ] M2, DFPlayer: two 8-pin
-- [ ] Amplifier: M3 for DFRobot (6-pin and 4-pin), or M4 for the generic one (3-pin and three 2-pin)
+- [ ] M4, generic amplifier: one 3-pin, three 2-pin
 
 ## 7. Large capacitors and checks
 
@@ -122,7 +122,7 @@ Test before it goes in the case.
 
 - [ ] Format the card as FAT32 with an MBR partition table. Cards over 32GB usually come as exFAT, which will not work.
 - [ ] Load music with the [Vintage Radio app](https://github.com/alexnoctis76/Vintage_radio/releases/latest), or by hand: folders `01`, `02` and so on with no gaps, files `001.mp3`, `002.mp3` and so on, constant bit rate, no ID3 tags
-- [ ] Unplugged: fit the modules, card, speakers and three cables
+- [ ] Unplugged: fit the modules, card, speakers, button and knob cables, and the LED cable if it is made
 - [ ] Plug in USB and turn the knob past the click
 
 | Control | Result |
