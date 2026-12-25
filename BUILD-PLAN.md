@@ -88,7 +88,7 @@ None of these have a direction.
 - [ ] 100nF (104): C2, C3
 - [ ] Solder and clip
 
-R11, R12 and R15 stay empty in this build.
+R11, R12 and R15 stay empty in this build. R15 is only used by the optional [accent lighting](ACCENT-LIGHTING.md), which can be added later.
 
 ## 5. Connectors
 

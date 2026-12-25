@@ -5,6 +5,7 @@ My build of [Zion Brock's Vintage Style AM Radio](https://www.zionbrock.com/radi
 - [BUILD-PLAN.md](BUILD-PLAN.md): the build in order, and which parts each step needs
 - [PARTS.md](PARTS.md): parts checklist
 - [LOG.md](LOG.md): dated build history
+- [ACCENT-LIGHTING.md](ACCENT-LIGHTING.md): optional LED lighting, parked for later
 - `photos/`: build photos
 - `docs/`: the PCB and wiring guides I started from
 

@@ -13,3 +13,5 @@ Newest first.
 - Found an XHP-5 housing in a connector box, so the knob cable can go ahead once its fit is checked. XHP-3 is still missing. The order was for five radios.
 - Correction: the XHP-3 housings did arrive. The XHP-5 was the missing one, and it has been found, so every connector is now on hand.
 - All parts are now on hand, including the 100uF capacitor. Ready to start step 1.
+- Looked into accent lighting with an Adafruit 6509 LED stick. It can run from the board with no other module, but needs a firmware change. Parked until the enclosure space and board layout are checked. Notes in [ACCENT-LIGHTING.md](ACCENT-LIGHTING.md).
+- Stopped here for the day. No build steps recorded as finished yet. Next: step 1, load the firmware.
