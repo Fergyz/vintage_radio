@@ -32,7 +32,7 @@ Follow `docs/Wiring Harness Assembly Guide.pdf`. Cut the four 12in leads in half
 
 **Button** (2-pin): either wire in either position.
 
-**LED** (3-pin at the board, 2-pin at the LED). Waiting for the XHP-3 housing. The light is only an indicator, so nothing else waits for it.
+**LED** (3-pin at the board, 2-pin at the LED).
 
 | Board plug | LED plug | LED leg |
 |---|---|---|

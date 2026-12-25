@@ -11,3 +11,4 @@ Newest first.
 - Missing: XHP-3 housing for the LED cable. The packing list shows five shipped.
 - Compared the packing list with the [DigiKey list](https://www.digikey.com/en/mylists/list/B0VSUA3P00): 28 of 29 lines match at five times the quantity. Line 19, the XHP-5 housing for the knob cable (455-2268-ND), was not shipped.
 - Found an XHP-5 housing in a connector box, so the knob cable can go ahead once its fit is checked. XHP-3 is still missing. The order was for five radios.
+- Correction: the XHP-3 housings did arrive. The XHP-5 was the missing one, and it has been found, so every connector is now on hand.

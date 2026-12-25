@@ -49,7 +49,7 @@ The order also has five 24-pin male strips for modules that come without pins. T
 | [ ] | 1 | Pushbutton | 2 |
 | [x] | 1 | LED, 3mm or 5mm | 2 |
 | [x] | 2 | JST XHP-2 housing | 2 |
-| [ ] | 1 | **Missing:** JST XHP-3 housing, DigiKey 455-2219-ND | 2 |
+| [x] | 1 | JST XHP-3 housing | 2 |
 | [x] | 1 | JST XHP-5 housing, from a connector box (check fit on the board connector) | 2 |
 | [x] | 2 | 6in JST XH pre-crimped lead, both ends crimped | 2 |
 | [x] | 4 | 12in JST XH pre-crimped lead, cut in half | 2 |
