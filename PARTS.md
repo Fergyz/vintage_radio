@@ -1,6 +1,6 @@
 # Parts checklist
 
-Quantities are for one radio, standard USB-powered build. Ticked items arrived in the DigiKey order of 2026-11-25, which holds enough for five radios. Tick the rest as you confirm them. "Step" refers to [BUILD-PLAN.md](BUILD-PLAN.md).
+Parts were ordered for five radios. Quantities below are for one radio, standard USB-powered build. Ticked items arrived in the DigiKey order of 2026-11-25, which has five times these quantities. Tick the rest as you confirm them. "Step" refers to [BUILD-PLAN.md](BUILD-PLAN.md).
 
 ## Amplifier: generic PAM8403, position M4
 
@@ -39,7 +39,7 @@ The order has the 2-pin and 3-pin female headers, which fit the generic PAM8403 
 | [x] | 1 | DFPlayer Mini, DFR0299 | 3, 6 |
 | [ ] | 1 | Generic PAM8403 amplifier | 3, 6 |
 
-The order also has five 24-pin male strips for modules that come without pins. The RP2040-Zero needs 23 pins and the generic amplifier needs 9.
+The order also has five 24-pin male strips for modules that come without pins. The RP2040-Zero needs 23 pins and the generic amplifier needs 9. Five strips cover one radio easily, but not five radios if every RP2040-Zero and amplifier comes without pins (160 pins needed, 120 supplied).
 
 ## Wiring
 
@@ -50,7 +50,7 @@ The order also has five 24-pin male strips for modules that come without pins. T
 | [x] | 1 | LED, 3mm or 5mm | 2 |
 | [x] | 2 | JST XHP-2 housing | 2 |
 | [ ] | 1 | **Missing:** JST XHP-3 housing, DigiKey 455-2219-ND | 2 |
-| [ ] | 1 | **Missing:** JST XHP-5 housing, DigiKey 455-2268-ND (never shipped) | 2 |
+| [x] | 1 | JST XHP-5 housing, from a connector box (check fit on the board connector) | 2 |
 | [x] | 2 | 6in JST XH pre-crimped lead, both ends crimped | 2 |
 | [x] | 4 | 12in JST XH pre-crimped lead, cut in half | 2 |
 | [x] | 2 + 5 | Heatshrink, 1/16in and 1/8in (optional) | 2 |

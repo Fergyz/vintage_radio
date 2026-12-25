@@ -10,3 +10,4 @@ Newest first.
 - Checked the DigiKey packing list: enough parts for five radios, including the 100uF capacitor, and headers for the generic PAM8403 amplifier.
 - Missing: XHP-3 housing for the LED cable. The packing list shows five shipped.
 - Compared the packing list with the [DigiKey list](https://www.digikey.com/en/mylists/list/B0VSUA3P00): 28 of 29 lines match at five times the quantity. Line 19, the XHP-5 housing for the knob cable (455-2268-ND), was not shipped.
+- Found an XHP-5 housing in a connector box, so the knob cable can go ahead once its fit is checked. XHP-3 is still missing. The order was for five radios.
