@@ -1,6 +1,6 @@
 # Parts checklist
 
-Parts were ordered for five radios. Quantities below are for one radio, standard USB-powered build. Ticked items arrived in the DigiKey order of 2026-11-25, which has five times these quantities. Tick the rest as you confirm them. "Step" refers to [BUILD-PLAN.md](BUILD-PLAN.md).
+Every part is on hand as of 2026-12-24, except that the printed enclosure and optional items are not confirmed. Quantities are for one radio, standard USB-powered build; the DigiKey order covers five. "Step" refers to [BUILD-PLAN.md](BUILD-PLAN.md).
 
 ## Amplifier: generic PAM8403, position M4
 
@@ -10,7 +10,7 @@ The order has the 2-pin and 3-pin female headers, which fit the generic PAM8403 
 
 | Have | Qty | Part | Goes to | Step |
 |---|---|---|---|---|
-| [ ] | 1 | Bare PCB, ZBVR-ZERO-PWB | | 3 to 7 |
+| [x] | 1 | Bare PCB, ZBVR-ZERO-PWB | | 3 to 7 |
 | [x] | 4 | 1K resistor | R1, R4, R5, R7 | 4 |
 | [x] | 1 | 4.7K resistor | R10 | 4 |
 | [x] | 2 | 10K resistor | R8, R9 | 4 |
@@ -35,9 +35,9 @@ The order has the 2-pin and 3-pin female headers, which fit the generic PAM8403 
 
 | Have | Qty | Part | Step |
 |---|---|---|---|
-| [ ] | 1 | RP2040-Zero | 1, 3, 6 |
+| [x] | 1 | RP2040-Zero | 1, 3, 6 |
 | [x] | 1 | DFPlayer Mini, DFR0299 | 3, 6 |
-| [ ] | 1 | Generic PAM8403 amplifier | 3, 6 |
+| [x] | 1 | Generic PAM8403 amplifier | 3, 6 |
 
 The order also has five 24-pin male strips for modules that come without pins. The RP2040-Zero needs 23 pins and the generic amplifier needs 9. Five strips cover one radio easily, but not five radios if every RP2040-Zero and amplifier comes without pins (160 pins needed, 120 supplied).
 
@@ -46,7 +46,7 @@ The order also has five 24-pin male strips for modules that come without pins. T
 | Have | Qty | Part | Step |
 |---|---|---|---|
 | [x] | 1 | 10K potentiometer with switch | 2 |
-| [ ] | 1 | Pushbutton | 2 |
+| [x] | 1 | Pushbutton | 2 |
 | [x] | 1 | LED, 3mm or 5mm | 2 |
 | [x] | 2 | JST XHP-2 housing | 2 |
 | [x] | 1 | JST XHP-3 housing | 2 |
@@ -60,15 +60,15 @@ The order also has five 24-pin male strips for modules that come without pins. T
 | Have | Qty | Part | Step |
 |---|---|---|---|
 | [ ] | 1 | Printed enclosure set | 9 |
-| [ ] | 2 | Speaker | 8, 9 |
-| [ ] | 1 | microSD card, 32GB or less is simplest | 8 |
-| [ ] | 4 | M3x5 screw, mount and back | 9 |
-| [ ] | 1 | M3x6 screw, antenna | 9 |
-| [ ] | 4 | M2x6 screw, speakers | 9 |
-| [ ] | 4 | BT2x6 self-tapping screw, circuit board | 9 |
-| [ ] | 5 | M3 heat-set insert | 9 |
-| [ ] | 1 | USB-C cable that carries data | 1, 8 |
-| [ ] | 1 | USB charger block | 9 |
+| [x] | 2 | Speaker | 8, 9 |
+| [x] | 1 | microSD card, 32GB or less is simplest | 8 |
+| [x] | 4 | M3x5 screw, mount and back | 9 |
+| [x] | 1 | M3x6 screw, antenna | 9 |
+| [x] | 4 | M2x6 screw, speakers | 9 |
+| [x] | 4 | BT2x6 self-tapping screw, circuit board | 9 |
+| [x] | 5 | M3 heat-set insert | 9 |
+| [x] | 1 | USB-C cable that carries data | 1, 8 |
+| [x] | 1 | USB charger block | 9 |
 | [ ] | 1 | Knob (optional) | 9 |
 | [ ] | 1 | Telescopic antenna (optional) | 9 |
 
