@@ -19,12 +19,14 @@ If one small part is missing in steps 4 to 7, leave its position empty and carry
 
 ## 1. Load the firmware
 
-- [ ] Download the `.uf2.zip` from the [latest release](https://github.com/mloit/zbvr-firmware/releases/latest) and unzip it.
-- [ ] Plug in the RP2040-Zero. Hold RESET, hold BOOT, release RESET, then release BOOT.
-- [ ] Copy the `.uf2` file, not the zip, to the `RPI-RP2` drive that appears.
-- [ ] It restarts by itself. The firmware guide says to expect a green light.
+- [x] Download the `.uf2.zip` from the [latest release](https://github.com/mloit/zbvr-firmware/releases/latest) and unzip it.
+- [x] Plug in the RP2040-Zero. Hold RESET, hold BOOT, release RESET, then release BOOT.
+- [x] Copy the `.uf2` file, not the zip, to the `RPI-RP2` drive that appears.
+- [x] It restarts by itself. **On a bare module, expect a purple (blue/purple) light.** It is waiting for the DFPlayer, which is not connected yet. The firmware guide says green, but that is for a radio with the knob turned off.
 
 No drive usually means a charge-only cable.
+
+Done for the first RP2040-Zero on 2026-12-24.
 
 ## 2. Make the three cables
 
@@ -132,6 +134,17 @@ Test before it goes in the case.
 | 2 short presses | Previous track |
 | 3 short presses | Restart album |
 | Long hold | Next album |
+
+Light on the RP2040-Zero, from firmware 26.0.3:
+
+| Light | Meaning |
+|---|---|
+| Green | Radio is off at the knob, waiting |
+| Purple | Knob is on, waiting for the DFPlayer or the microSD card. Normal for a moment; if it stays, check both |
+| Cyan | Playing the radio sound effect |
+| Blue | Playing a song |
+| Orange | Warning, such as resyncing the track list or restarting |
+| Red | Error. Turn the knob off to restart it |
 
 If anything gets hot or smells, unplug it and go back to step 7.
 

@@ -14,4 +14,5 @@ Newest first.
 - Correction: the XHP-3 housings did arrive. The XHP-5 was the missing one, and it has been found, so every connector is now on hand.
 - All parts are now on hand, including the 100uF capacitor. Ready to start step 1.
 - Looked into accent lighting with an Adafruit 6509 LED stick. It can run from the board with no other module, but needs a firmware change. Parked until the enclosure space and board layout are checked. Notes in [ACCENT-LIGHTING.md](ACCENT-LIGHTING.md).
-- Stopped here for the day. No build steps recorded as finished yet. Next: step 1, load the firmware.
+- **Step 1 done for the first radio.** Loaded the firmware on one RP2040-Zero. The light is blue/purple, not the green the guide mentions. The firmware code shows this is right for a bare module: it is waiting for a DFPlayer. Added the light colours to step 8.
+- Next: step 2, the three cables, and step 3, pins on the modules.
