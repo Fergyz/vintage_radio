@@ -9,4 +9,4 @@ Newest first.
 - Found that the v1.2 PCB guide predates a fix: a 100uF capacitor at J10 that stops the board resetting at switch-on. Added to the parts list and step 7.
 - Checked the DigiKey packing list: enough parts for five radios, including the 100uF capacitor, and headers for the generic PAM8403 amplifier.
 - Missing: XHP-3 housing for the LED cable. The packing list shows five shipped.
-- To check: XHP-5 housing for the knob cable. It is not on the packing list, and line 19 of the order is absent.
+- Compared the packing list with the [DigiKey list](https://www.digikey.com/en/mylists/list/B0VSUA3P00): 28 of 29 lines match at five times the quantity. Line 19, the XHP-5 housing for the knob cable (455-2268-ND), was not shipped.

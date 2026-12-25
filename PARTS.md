@@ -50,7 +50,7 @@ The order also has five 24-pin male strips for modules that come without pins. T
 | [x] | 1 | LED, 3mm or 5mm | 2 |
 | [x] | 2 | JST XHP-2 housing | 2 |
 | [ ] | 1 | **Missing:** JST XHP-3 housing, DigiKey 455-2219-ND | 2 |
-| [ ] | 1 | **Check:** JST XHP-5 housing, not on the packing list | 2 |
+| [ ] | 1 | **Missing:** JST XHP-5 housing, DigiKey 455-2268-ND (never shipped) | 2 |
 | [x] | 2 | 6in JST XH pre-crimped lead, both ends crimped | 2 |
 | [x] | 4 | 12in JST XH pre-crimped lead, cut in half | 2 |
 | [x] | 2 + 5 | Heatshrink, 1/16in and 1/8in (optional) | 2 |
